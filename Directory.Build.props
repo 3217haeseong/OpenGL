@@ -1,0 +1,35 @@
+<Project>
+	<PropertyGroup>
+		<OpenGLRoot>$(MSBuildThisFileDirectory)</OpenGLRoot>
+	</PropertyGroup>
+
+	<ItemDefinitionGroup>
+		<ClCompile>
+			<AdditionalIncludeDirectories>
+				$(OpenGLRoot);
+				$(OpenGLRoot)LearnOpenGL;
+				$(OpenGLRoot)LearnOpenGL\Include;
+				%(AdditionalIncludeDirectories)
+			</AdditionalIncludeDirectories>
+		</ClCompile>
+
+		<Link>
+			<AdditionalLibraryDirectories>
+				$(OpenGLRoot)glfw-3.5.1\build\src\Debug;
+				%(AdditionalLibraryDirectories)
+			</AdditionalLibraryDirectories>
+
+			<AdditionalDependencies>
+				glfw3.lib;
+				opengl32.lib;
+				%(AdditionalDependencies)
+			</AdditionalDependencies>
+		</Link>
+	</ItemDefinitionGroup>
+
+	<ItemGroup>
+		<ClCompile Include="$(OpenGLRoot)LearnOpenGL\src\glad.c"/>
+		<ClCompile Include="$(OpenGLRoot)LearnOpenGL\Shader.cpp"/>
+		<ClCompile Include ="$(OpenGLRoot)LearnOpenGL\Camera.h"/>
+	</ItemGroup>
+</Project>

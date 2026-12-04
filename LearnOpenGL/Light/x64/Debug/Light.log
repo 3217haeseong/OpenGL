@@ -1,0 +1,8 @@
+﻿  main.cpp
+C:\OpenGL\LearnOpenGL\Light\main.cpp(216,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\Light\main.cpp(217,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\Light\main.cpp(221,16): warning C4244: '초기화 중': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\Light\main.cpp(222,16): warning C4244: '초기화 중': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\Light\main.cpp(223,10): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\Light\main.cpp(224,10): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  Light.vcxproj -> C:\OpenGL\LearnOpenGL\Light\x64\Debug\Light.exe

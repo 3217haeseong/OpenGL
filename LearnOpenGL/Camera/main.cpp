@@ -6,6 +6,7 @@
 #include <glm/glm.hpp>
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/gtc/type_ptr.hpp>
+#include <Camera.h>
 
 #define STB_IMAGE_IMPLEMENTATION
 #include "stb_image.h"
@@ -122,6 +123,7 @@ glm::vec3 cameraPos = glm::vec3(0.0f, 0.0f, 3.0f);
 glm::vec3 cameraFront = glm::vec3(0.0f, 0.0f, -1.0f);
 glm::vec3 cameraUp = glm::vec3(0.0f, 1.0f, 0.0f);
 
+Camera camera(glm::vec3(0.0f, 0.0f, 3.0f));
 bool firstMouse = true;
 float yaw = -90.0f;
 float pitch = 0.0f;
@@ -174,7 +176,6 @@ int main()
 
 	glm::mat4 projection;
 	
-
 	while (!glfwWindowShouldClose(window))
 	{
 		// 입력 처리
@@ -405,8 +406,4 @@ void InitTexture()
 	}
 	stbi_image_free(data);
 
-}
-
-void DrawTexture()
-{
 }
