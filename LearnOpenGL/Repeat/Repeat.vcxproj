@@ -141,6 +141,12 @@
   <ItemGroup>
     <ClCompile Include="main.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <Text Include="RepeatFragmentShader.fs" />
+    <Text Include="RepeatFragmentShader2.fs" />
+    <Text Include="RepeatVertexShader.vs" />
+    <Text Include="RepeatVertexShader2.vs" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
