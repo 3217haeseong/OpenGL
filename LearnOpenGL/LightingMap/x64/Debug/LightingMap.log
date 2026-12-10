@@ -1,8 +1,8 @@
 ﻿  main.cpp
-C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(235,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
-C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(236,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
-C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(240,16): warning C4244: '초기화 중': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
-C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(241,16): warning C4244: '초기화 중': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
-C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(242,10): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
-C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(243,10): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(240,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(241,11): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(245,16): warning C4244: '초기화 중': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(246,16): warning C4244: '초기화 중': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(247,10): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\OpenGL\LearnOpenGL\LightingMap\main.cpp(248,10): warning C4244: '=': 'double'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
   LightingMap.vcxproj -> C:\OpenGL\LearnOpenGL\LightingMap\x64\Debug\LightingMap.exe

@@ -124,12 +124,13 @@ int main()
 
 	unsigned int diffuseMap = loadTexture("C:/OpenGL/LearnOpenGL/LightingMap/container.png");
 	unsigned int specularMap = loadTexture("C:/OpenGL/LearnOpenGL/LightingMap/container_specular.png");
-
-	
+	unsigned int Practice3Map = loadTexture("C:/OpenGL/LearnOpenGL/LightingMap/lighting_maps_specular_color.png");
+	unsigned int ambientMap = loadTexture("C:/OpenGL/LearnOpenGL/LightingMap/matrix.jpg");
 
 	MapCubeShader.use();
 	MapCubeShader.setInt("material.diffuse", 0);
 	MapCubeShader.setInt("material.specular", 1);
+	MapCubeShader.setInt("material.ambient", 2);
 
 	while (!glfwWindowShouldClose(window))
 	{
@@ -145,11 +146,9 @@ int main()
 		MapCubeShader.use();
 		MapCubeShader.setVec3("light.position", lightPos);
 		MapCubeShader.setVec3("viewPos", camera.Position);
-		/*MapCubeShader.setVec3("material.ambient", glm::vec3(0.0f, 0.1f, 0.06f));
-		MapCubeShader.setVec3("material.diffuse", glm::vec3(0.0f, 0.50980392f, 0.50980392f));
-		MapCubeShader.setVec3("material.specular", glm::vec3(0.50196078f, 0.50196078f, 0.50196078f));*/
 
-		MapCubeShader.setVec3("light.ambient", glm::vec3(0.2f, 0.2f, 0.2f));
+		//MapCubeShader.setVec3("light.ambient", glm::vec3(0.2f, 0.2f, 0.2f));
+		MapCubeShader.setVec3("light.ambient", glm::vec3(0.5f, 0.5f, 0.5f));
 		MapCubeShader.setVec3("light.diffuse", glm::vec3(0.5f, 0.5f, 0.5f));
 		MapCubeShader.setVec3("light.specular", glm::vec3(1.0f, 1.0f, 1.0f));
 		MapCubeShader.setFloat("material.shininess", 64.0f);
@@ -165,8 +164,14 @@ int main()
 		glActiveTexture(GL_TEXTURE0);
 		glBindTexture(GL_TEXTURE_2D, diffuseMap);
 
+		/*glActiveTexture(GL_TEXTURE1);
+		glBindTexture(GL_TEXTURE_2D, specularMap);*/
+
 		glActiveTexture(GL_TEXTURE1);
-		glBindTexture(GL_TEXTURE_2D, specularMap);
+		glBindTexture(GL_TEXTURE_2D, Practice3Map);
+
+		glActiveTexture(GL_TEXTURE2);
+		glBindTexture(GL_TEXTURE_2D, ambientMap);
 
 		glBindVertexArray(cubeVAO);
 		glDrawArrays(GL_TRIANGLES, 0, 36);
