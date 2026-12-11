@@ -1,0 +1,1 @@
+C:\OpenGL\LearnOpenGL\MultipleLights\x64\Debug\MultipleLights.exe
